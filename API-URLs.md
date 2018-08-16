@@ -23,6 +23,8 @@ updateReview: /api/review/{reviewId}
 
 deleteReview: /api/review/{reviewId}
 
+findAllReviewsForVideo: /api/video/{videoId}/review
+
 findAllReviewsForVideoForUser: /api/user/video/{videoId}/review
 # Videos
 
