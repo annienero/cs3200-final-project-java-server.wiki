@@ -22,6 +22,8 @@ createReview: /api/video/{videoId}/review
 updateReview: /api/review/{reviewId}
 
 deleteReview: /api/review/{reviewId}
+
+findAllReviewsForVideoForUser: /api/user/video/{videoId}/review
 # Videos
 
 findAllVideos: /api/video
